@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
-    <img alt="SolTools: verifiable Solana tools with no platform fees and no tracking." src=".github/readme/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/.github/readme/banner-dark.png">
+    <img alt="SolTools: verifiable Solana tools with no platform fees and no tracking." src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/.github/readme/banner-light.png" width="100%">
   </picture>
 </p>
 
@@ -17,13 +17,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/divider-dark.svg">
-    <img alt="" src=".github/readme/divider-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/.github/readme/divider-dark.png">
+    <img alt="" src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/.github/readme/divider-light.png" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <img src="docs/preview-hub.png?v=2" alt="The SolTools hub" width="100%"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-hub.png?v=2" alt="The SolTools hub" width="100%"/>
 </p>
 
 ## Overview
@@ -52,7 +52,7 @@ Visit **[soltools.net](https://soltools.net)** to browse all tools.
 ### SOL Reclaimer
 
 <p align="center">
-  <img src="docs/preview-reclaim.png" alt="SOL Reclaimer" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-reclaim.png" alt="SOL Reclaimer" width="800"/>
 </p>
 
 1. Go to [soltools.net/reclaim](https://soltools.net/reclaim)
@@ -66,7 +66,7 @@ Visit **[soltools.net](https://soltools.net)** to browse all tools.
 #### Burn
 
 <p align="center">
-  <img src="docs/preview-burn.png" alt="Burn Tokens" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-burn.png" alt="Burn Tokens" width="800"/>
 </p>
 
 Permanently destroy tokens by sending them to a burn address. Tokens are removed from circulating supply and can never be recovered.
@@ -74,7 +74,7 @@ Permanently destroy tokens by sending them to a burn address. Tokens are removed
 #### Lock
 
 <p align="center">
-  <img src="docs/preview-lock.png" alt="Lock Tokens" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-lock.png" alt="Lock Tokens" width="800"/>
 </p>
 
 Lock tokens for a set duration using on-chain vesting contracts. Non-cancellable, non-transferable, fully on-chain.
@@ -89,7 +89,7 @@ Lock tokens for a set duration using on-chain vesting contracts. Non-cancellable
 ### Vanity Generator
 
 <p align="center">
-  <img src="docs/preview-vanity.png" alt="Vanity Generator" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-vanity.png" alt="Vanity Generator" width="800"/>
 </p>
 
 1. Go to [soltools.net/vanity](https://soltools.net/vanity)
@@ -101,7 +101,7 @@ Lock tokens for a set duration using on-chain vesting contracts. Non-cancellable
 ### Token Scanner
 
 <p align="center">
-  <img src="docs/preview-scanner.png" alt="Token Scanner" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-scanner.png" alt="Token Scanner" width="800"/>
 </p>
 
 1. Go to [soltools.net/scan](https://soltools.net/scan)
@@ -112,7 +112,7 @@ Lock tokens for a set duration using on-chain vesting contracts. Non-cancellable
 ### Wallet X-Ray
 
 <p align="center">
-  <img src="docs/preview-xray.png" alt="Wallet X-Ray" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-xray.png" alt="Wallet X-Ray" width="800"/>
 </p>
 
 1. Go to [soltools.net/xray](https://soltools.net/xray)
@@ -121,13 +121,13 @@ Lock tokens for a set duration using on-chain vesting contracts. Non-cancellable
 4. Save wallets to track balances and quickly re-analyze them
 
 <p align="center">
-  <img src="docs/preview-xray-tracked.png" alt="Wallet X-Ray — Tracked Wallets" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-xray-tracked.png" alt="Wallet X-Ray — Tracked Wallets" width="800"/>
 </p>
 
 ### Hackathon Screener
 
 <p align="center">
-  <img src="docs/preview-hackathon.png" alt="Hackathon Screener" width="800"/>
+  <img src="https://raw.githubusercontent.com/dequaviousthe7th/sol-tools/main/docs/preview-hackathon.png" alt="Hackathon Screener" width="800"/>
 </p>
 
 1. Go to [soltools.net/hackathon](https://soltools.net/hackathon)
