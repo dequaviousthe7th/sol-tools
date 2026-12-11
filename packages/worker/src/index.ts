@@ -596,7 +596,9 @@ async function handleHeartbeat(request: Request, env: Env): Promise<Response> {
     return jsonResponse({ error: 'Invalid sessionId' }, 400, request, env);
   }
 
-  await env.STATS.put(`visitor:${sessionId}`, '1', { expirationTtl: 120 });
+  // One write per visitor per 10 minutes, not one a minute: Workers KV's free plan allows 1,000 writes a day.
+  const key = `visitor:${sessionId}`;
+  if (!(await env.STATS.get(key))) await env.STATS.put(key, '1', { expirationTtl: 600 });
   return jsonResponse({ ok: true }, 200, request, env);
 }
 
@@ -3554,6 +3556,9 @@ export default {
       cursor = result.list_complete ? undefined : result.cursor;
     } while (cursor);
 
-    await env.STATS.put('stats:activeVisitors', String(totalVisitors));
+    // Written only when the number moves: the free plan allows 1,000 writes and 1,000 lists a day.
+    if ((await env.STATS.get('stats:activeVisitors')) !== String(totalVisitors)) {
+      await env.STATS.put('stats:activeVisitors', String(totalVisitors));
+    }
   },
 };
